@@ -1,0 +1,123 @@
+{
+  "source_split": "held_out_test_20pct",
+  "source_run_id": "20261224_115804_full",
+  "vwc_threshold_pct": 11.4,
+  "note": "Non-chronological class-balanced controlled evaluation streams. Within each Farm_ID, all minority-class rows are kept and an equal number of majority-class rows are sampled without replacement, then shuffled.",
+  "seeds": {
+    "17": {
+      "csv_path": "experiment_workspace/data/class_balanced/balanced_test_seed_17.csv",
+      "sample_ids_path": "experiment_workspace/data/class_balanced/sample_ids_seed_17.json",
+      "n_samples": 1930,
+      "class_counts": {
+        "Dry": 965,
+        "Wet": 965
+      },
+      "farm_stats": {
+        "Kolkata_Farm_1": {
+          "orig_wet": 1509,
+          "orig_dry": 622,
+          "selected_wet": 622,
+          "selected_dry": 622
+        },
+        "Kolkata_Farm_2": {
+          "orig_wet": 1789,
+          "orig_dry": 343,
+          "selected_wet": 343,
+          "selected_dry": 343
+        }
+      }
+    },
+    "29": {
+      "csv_path": "experiment_workspace/data/class_balanced/balanced_test_seed_29.csv",
+      "sample_ids_path": "experiment_workspace/data/class_balanced/sample_ids_seed_29.json",
+      "n_samples": 1930,
+      "class_counts": {
+        "Dry": 965,
+        "Wet": 965
+      },
+      "farm_stats": {
+        "Kolkata_Farm_1": {
+          "orig_wet": 1509,
+          "orig_dry": 622,
+          "selected_wet": 622,
+          "selected_dry": 622
+        },
+        "Kolkata_Farm_2": {
+          "orig_wet": 1789,
+          "orig_dry": 343,
+          "selected_wet": 343,
+          "selected_dry": 343
+        }
+      }
+    },
+    "43": {
+      "csv_path": "experiment_workspace/data/class_balanced/balanced_test_seed_43.csv",
+      "sample_ids_path": "experiment_workspace/data/class_balanced/sample_ids_seed_43.json",
+      "n_samples": 1930,
+      "class_counts": {
+        "Wet": 965,
+        "Dry": 965
+      },
+      "farm_stats": {
+        "Kolkata_Farm_1": {
+          "orig_wet": 1509,
+          "orig_dry": 622,
+          "selected_wet": 622,
+          "selected_dry": 622
+        },
+        "Kolkata_Farm_2": {
+          "orig_wet": 1789,
+          "orig_dry": 343,
+          "selected_wet": 343,
+          "selected_dry": 343
+        }
+      }
+    },
+    "59": {
+      "csv_path": "experiment_workspace/data/class_balanced/balanced_test_seed_59.csv",
+      "sample_ids_path": "experiment_workspace/data/class_balanced/sample_ids_seed_59.json",
+      "n_samples": 1930,
+      "class_counts": {
+        "Dry": 965,
+        "Wet": 965
+      },
+      "farm_stats": {
+        "Kolkata_Farm_1": {
+          "orig_wet": 1509,
+          "orig_dry": 622,
+          "selected_wet": 622,
+          "selected_dry": 622
+        },
+        "Kolkata_Farm_2": {
+          "orig_wet": 1789,
+          "orig_dry": 343,
+          "selected_wet": 343,
+          "selected_dry": 343
+        }
+      }
+    },
+    "71": {
+      "csv_path": "experiment_workspace/data/class_balanced/balanced_test_seed_71.csv",
+      "sample_ids_path": "experiment_workspace/data/class_balanced/sample_ids_seed_71.json",
+      "n_samples": 1930,
+      "class_counts": {
+        "Wet": 965,
+        "Dry": 965
+      },
+      "farm_stats": {
+        "Kolkata_Farm_1": {
+          "orig_wet": 1509,
+          "orig_dry": 622,
+          "selected_wet": 622,
+          "selected_dry": 622
+        },
+        "Kolkata_Farm_2": {
+          "orig_wet": 1789,
+          "orig_dry": 343,
+          "selected_wet": 343,
+          "selected_dry": 343
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,894 @@
+{
+  "run_id": "20261224_115804_full",
+  "mode": "full",
+  "dataset": "experiment_workspace/data/smart_bin_labeled_moisture_dataset-compressed.zip",
+  "tuning": {
+    "fixed_threshold": 764.0,
+    "fixed_val_metrics": {
+      "n_samples": 4262,
+      "accuracy": 0.90427,
+      "balanced_accuracy": 0.899705,
+      "precision_wet": 0.898792,
+      "recall_wet": 0.870752,
+      "f1_wet": 0.88455,
+      "precision_dry": 0.908046,
+      "recall_dry": 0.928658,
+      "f1_dry": 0.918236,
+      "macro_f1": 0.901393,
+      "confusion_matrix": {
+        "tp": 1563,
+        "tn": 2291,
+        "fp": 176,
+        "fn": 232
+      }
+    },
+    "best_knn": {
+      "k": 5,
+      "sigma": 25.0
+    },
+    "knn_val_search": [
+      {
+        "k": 1,
+        "sigma": 20.0,
+        "val_accuracy": 0.673862,
+        "val_balanced_accuracy": 0.683454,
+        "val_macro_f1": 0.673142
+      },
+      {
+        "k": 3,
+        "sigma": 15.0,
+        "val_accuracy": 0.776631,
+        "val_balanced_accuracy": 0.784973,
+        "val_macro_f1": 0.775504
+      },
+      {
+        "k": 3,
+        "sigma": 25.0,
+        "val_accuracy": 0.7771,
+        "val_balanced_accuracy": 0.785606,
+        "val_macro_f1": 0.776005
+      },
+      {
+        "k": 3,
+        "sigma": 40.0,
+        "val_accuracy": 0.7771,
+        "val_balanced_accuracy": 0.785606,
+        "val_macro_f1": 0.776005
+      },
+      {
+        "k": 5,
+        "sigma": 25.0,
+        "val_accuracy": 0.81206,
+        "val_balanced_accuracy": 0.818005,
+        "val_macro_f1": 0.810481
+      },
+      {
+        "k": 5,
+        "sigma": 40.0,
+        "val_accuracy": 0.81206,
+        "val_balanced_accuracy": 0.818005,
+        "val_macro_f1": 0.810481
+      }
+    ],
+    "best_wom": {
+      "sigma": 15.0,
+      "update_radius": 8.0,
+      "merge_gap": 15.0,
+      "decay_rate": 0.02,
+      "decay_scale": 100.0
+    },
+    "wom_val_search": [
+      {
+        "sigma": 15.0,
+        "update_radius": 8.0,
+        "merge_gap": 15.0,
+        "decay_rate": 0.02,
+        "decay_scale": 100.0,
+        "val_accuracy": 0.925622,
+        "val_balanced_accuracy": 0.923156,
+        "val_macro_f1": 0.923638
+      },
+      {
+        "sigma": 25.0,
+        "update_radius": 10.0,
+        "merge_gap": 18.0,
+        "decay_rate": 0.02,
+        "decay_scale": 100.0,
+        "val_accuracy": 0.915063,
+        "val_balanced_accuracy": 0.912594,
+        "val_macro_f1": 0.912845
+      },
+      {
+        "sigma": 25.0,
+        "update_radius": 12.0,
+        "merge_gap": 20.0,
+        "decay_rate": 0.05,
+        "decay_scale": 100.0,
+        "val_accuracy": 0.91694,
+        "val_balanced_accuracy": 0.918768,
+        "val_macro_f1": 0.915438
+      },
+      {
+        "sigma": 40.0,
+        "update_radius": 15.0,
+        "merge_gap": 25.0,
+        "decay_rate": 0.02,
+        "decay_scale": 100.0,
+        "val_accuracy": 0.887142,
+        "val_balanced_accuracy": 0.88491,
+        "val_macro_f1": 0.884412
+      },
+      {
+        "sigma": 40.0,
+        "update_radius": 15.0,
+        "merge_gap": 25.0,
+        "decay_rate": 0.08,
+        "decay_scale": 100.0,
+        "val_accuracy": 0.915533,
+        "val_balanced_accuracy": 0.913152,
+        "val_macro_f1": 0.91334
+      },
+      {
+        "sigma": 60.0,
+        "update_radius": 20.0,
+        "merge_gap": 30.0,
+        "decay_rate": 0.05,
+        "decay_scale": 150.0,
+        "val_accuracy": 0.86931,
+        "val_balanced_accuracy": 0.876563,
+        "val_macro_f1": 0.868189
+      }
+    ]
+  },
+  "scenarios": {
+    "original": {
+      "description": "Unmodified EcoIrrigate chronological observations (no simulated drift).",
+      "is_simulated": false,
+      "drift_start_idx": null,
+      "parameters": {},
+      "models": {
+        "FixedThreshold": {
+          "model": "FixedThreshold",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.966925,
+            "balanced_accuracy": 0.94307,
+            "precision_wet": 0.971053,
+            "recall_wet": 0.986659,
+            "f1_wet": 0.978794,
+            "precision_dry": 0.951754,
+            "recall_dry": 0.899482,
+            "f1_dry": 0.92488,
+            "macro_f1": 0.951837,
+            "confusion_matrix": {
+              "tp": 3254,
+              "tn": 868,
+              "fp": 97,
+              "fn": 44
+            }
+          },
+          "avg_predict_ms": 0.001898,
+          "total_predict_ms": 8.0913,
+          "avg_update_ms": 0.000101,
+          "total_update_ms": 0.4312,
+          "max_memory_size": 1,
+          "avg_memory_size": 1.0,
+          "recovery_steps": null,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/original_FixedThreshold.csv"
+        },
+        "OnlineBoundedKNN": {
+          "model": "OnlineBoundedKNN",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.947455,
+            "balanced_accuracy": 0.90373,
+            "precision_wet": 0.950205,
+            "recall_wet": 0.983626,
+            "f1_wet": 0.966627,
+            "precision_dry": 0.936396,
+            "recall_dry": 0.823834,
+            "f1_dry": 0.876516,
+            "macro_f1": 0.921571,
+            "confusion_matrix": {
+              "tp": 3244,
+              "tn": 795,
+              "fp": 170,
+              "fn": 54
+            }
+          },
+          "avg_predict_ms": 0.004511,
+          "total_predict_ms": 19.23,
+          "avg_update_ms": 0.004651,
+          "total_update_ms": 19.8284,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": null,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/original_OnlineBoundedKNN.csv"
+        },
+        "WebOfMemory_V1": {
+          "model": "WebOfMemory_V1",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.992259,
+            "balanced_accuracy": 0.989866,
+            "precision_wet": 0.995749,
+            "recall_wet": 0.994239,
+            "f1_wet": 0.994993,
+            "precision_dry": 0.980412,
+            "recall_dry": 0.985492,
+            "f1_dry": 0.982946,
+            "macro_f1": 0.988969,
+            "confusion_matrix": {
+              "tp": 3279,
+              "tn": 951,
+              "fp": 14,
+              "fn": 19
+            }
+          },
+          "avg_predict_ms": 0.006001,
+          "total_predict_ms": 25.5827,
+          "avg_update_ms": 0.009531,
+          "total_update_ms": 40.6321,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": null,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/original_WebOfMemory_V1.csv"
+        },
+        "WebOfMemory_Graph": {
+          "model": "WebOfMemory_Graph",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.992259,
+            "balanced_accuracy": 0.989866,
+            "precision_wet": 0.995749,
+            "recall_wet": 0.994239,
+            "f1_wet": 0.994993,
+            "precision_dry": 0.980412,
+            "recall_dry": 0.985492,
+            "f1_dry": 0.982946,
+            "macro_f1": 0.988969,
+            "confusion_matrix": {
+              "tp": 3279,
+              "tn": 951,
+              "fp": 14,
+              "fn": 19
+            }
+          },
+          "avg_predict_ms": 0.024342,
+          "total_predict_ms": 103.7704,
+          "avg_update_ms": 0.010863,
+          "total_update_ms": 46.3069,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": null,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/original_WebOfMemory_Graph.csv"
+        }
+      }
+    },
+    "abrupt_shift": {
+      "description": "Controlled simulated abrupt ADC offset (+45.0 counts) from index 1065.",
+      "is_simulated": true,
+      "drift_start_idx": 1065,
+      "parameters": {
+        "shift_adc": 45.0,
+        "start_frac": 0.25,
+        "start_idx": 1065
+      },
+      "models": {
+        "FixedThreshold": {
+          "model": "FixedThreshold",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.815857,
+            "balanced_accuracy": 0.846535,
+            "precision_wet": 0.965198,
+            "recall_wet": 0.790479,
+            "f1_wet": 0.869145,
+            "precision_dry": 0.557618,
+            "recall_dry": 0.902591,
+            "f1_dry": 0.689355,
+            "macro_f1": 0.77925,
+            "confusion_matrix": {
+              "tp": 2607,
+              "tn": 871,
+              "fp": 94,
+              "fn": 691
+            }
+          },
+          "avg_predict_ms": 0.002243,
+          "total_predict_ms": 9.5604,
+          "avg_update_ms": 0.000109,
+          "total_update_ms": 0.4647,
+          "max_memory_size": 1,
+          "avg_memory_size": 1.0,
+          "recovery_steps": 1191,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/abrupt_shift_FixedThreshold.csv"
+        },
+        "OnlineBoundedKNN": {
+          "model": "OnlineBoundedKNN",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.946751,
+            "balanced_accuracy": 0.903275,
+            "precision_wet": 0.950161,
+            "recall_wet": 0.982717,
+            "f1_wet": 0.966165,
+            "precision_dry": 0.933099,
+            "recall_dry": 0.823834,
+            "f1_dry": 0.875069,
+            "macro_f1": 0.920617,
+            "confusion_matrix": {
+              "tp": 3241,
+              "tn": 795,
+              "fp": 170,
+              "fn": 57
+            }
+          },
+          "avg_predict_ms": 0.004941,
+          "total_predict_ms": 21.0633,
+          "avg_update_ms": 0.004803,
+          "total_update_ms": 20.4769,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": 100,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/abrupt_shift_OnlineBoundedKNN.csv"
+        },
+        "WebOfMemory_V1": {
+          "model": "WebOfMemory_V1",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.988037,
+            "balanced_accuracy": 0.983838,
+            "precision_wet": 0.993015,
+            "recall_wet": 0.99151,
+            "f1_wet": 0.992262,
+            "precision_dry": 0.971134,
+            "recall_dry": 0.976166,
+            "f1_dry": 0.973643,
+            "macro_f1": 0.982953,
+            "confusion_matrix": {
+              "tp": 3270,
+              "tn": 942,
+              "fp": 23,
+              "fn": 28
+            }
+          },
+          "avg_predict_ms": 0.007281,
+          "total_predict_ms": 31.0376,
+          "avg_update_ms": 0.011372,
+          "total_update_ms": 48.4779,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": 100,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/abrupt_shift_WebOfMemory_V1.csv"
+        },
+        "WebOfMemory_Graph": {
+          "model": "WebOfMemory_Graph",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.988037,
+            "balanced_accuracy": 0.983838,
+            "precision_wet": 0.993015,
+            "recall_wet": 0.99151,
+            "f1_wet": 0.992262,
+            "precision_dry": 0.971134,
+            "recall_dry": 0.976166,
+            "f1_dry": 0.973643,
+            "macro_f1": 0.982953,
+            "confusion_matrix": {
+              "tp": 3270,
+              "tn": 942,
+              "fp": 23,
+              "fn": 28
+            }
+          },
+          "avg_predict_ms": 0.024833,
+          "total_predict_ms": 105.8635,
+          "avg_update_ms": 0.011104,
+          "total_update_ms": 47.3373,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": 100,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/abrupt_shift_WebOfMemory_Graph.csv"
+        }
+      }
+    },
+    "gradual_linear": {
+      "description": "Controlled simulated linear ADC ramp (0 -> +60.0 counts) from index 852 to 2984.",
+      "is_simulated": true,
+      "drift_start_idx": 852,
+      "parameters": {
+        "max_shift_adc": 60.0,
+        "start_frac": 0.2,
+        "end_frac": 0.7,
+        "start_idx": 852,
+        "end_idx": 2984
+      },
+      "models": {
+        "FixedThreshold": {
+          "model": "FixedThreshold",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.879662,
+            "balanced_accuracy": 0.888872,
+            "precision_wet": 0.969329,
+            "recall_wet": 0.872044,
+            "f1_wet": 0.918117,
+            "precision_dry": 0.674383,
+            "recall_dry": 0.905699,
+            "f1_dry": 0.773109,
+            "macro_f1": 0.845613,
+            "confusion_matrix": {
+              "tp": 2876,
+              "tn": 874,
+              "fp": 91,
+              "fn": 422
+            }
+          },
+          "avg_predict_ms": 0.002022,
+          "total_predict_ms": 8.618,
+          "avg_update_ms": 0.000101,
+          "total_update_ms": 0.4316,
+          "max_memory_size": 1,
+          "avg_memory_size": 1.0,
+          "recovery_steps": 100,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/gradual_linear_FixedThreshold.csv"
+        },
+        "OnlineBoundedKNN": {
+          "model": "OnlineBoundedKNN",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.90875,
+            "balanced_accuracy": 0.878715,
+            "precision_wet": 0.947676,
+            "recall_wet": 0.933596,
+            "f1_wet": 0.940583,
+            "precision_dry": 0.784024,
+            "recall_dry": 0.823834,
+            "f1_dry": 0.803436,
+            "macro_f1": 0.87201,
+            "confusion_matrix": {
+              "tp": 3079,
+              "tn": 795,
+              "fp": 170,
+              "fn": 219
+            }
+          },
+          "avg_predict_ms": 0.00504,
+          "total_predict_ms": 21.4838,
+          "avg_update_ms": 0.004998,
+          "total_update_ms": 21.3056,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": 100,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/gradual_linear_OnlineBoundedKNN.csv"
+        },
+        "WebOfMemory_V1": {
+          "model": "WebOfMemory_V1",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.991555,
+            "balanced_accuracy": 0.989777,
+            "precision_wet": 0.996046,
+            "recall_wet": 0.993026,
+            "f1_wet": 0.994534,
+            "precision_dry": 0.97641,
+            "recall_dry": 0.986528,
+            "f1_dry": 0.981443,
+            "macro_f1": 0.987989,
+            "confusion_matrix": {
+              "tp": 3275,
+              "tn": 952,
+              "fp": 13,
+              "fn": 23
+            }
+          },
+          "avg_predict_ms": 0.006402,
+          "total_predict_ms": 27.293,
+          "avg_update_ms": 0.010028,
+          "total_update_ms": 42.7484,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": 100,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/gradual_linear_WebOfMemory_V1.csv"
+        },
+        "WebOfMemory_Graph": {
+          "model": "WebOfMemory_Graph",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.991555,
+            "balanced_accuracy": 0.989777,
+            "precision_wet": 0.996046,
+            "recall_wet": 0.993026,
+            "f1_wet": 0.994534,
+            "precision_dry": 0.97641,
+            "recall_dry": 0.986528,
+            "f1_dry": 0.981443,
+            "macro_f1": 0.987989,
+            "confusion_matrix": {
+              "tp": 3275,
+              "tn": 952,
+              "fp": 13,
+              "fn": 23
+            }
+          },
+          "avg_predict_ms": 0.023223,
+          "total_predict_ms": 98.9981,
+          "avg_update_ms": 0.010141,
+          "total_update_ms": 43.2325,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": 100,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/gradual_linear_WebOfMemory_Graph.csv"
+        }
+      }
+    },
+    "multistage": {
+      "description": "Controlled simulated two-stage shift (+45.0 at index 1065, -25.0 at index 2770).",
+      "is_simulated": true,
+      "drift_start_idx": 1065,
+      "parameters": {
+        "shift1_adc": 45.0,
+        "stage1_idx": 1065,
+        "shift2_adc": -25.0,
+        "stage2_idx": 2770
+      },
+      "models": {
+        "FixedThreshold": {
+          "model": "FixedThreshold",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.829228,
+            "balanced_accuracy": 0.855176,
+            "precision_wet": 0.965917,
+            "recall_wet": 0.807762,
+            "f1_wet": 0.879789,
+            "precision_dry": 0.578738,
+            "recall_dry": 0.902591,
+            "f1_dry": 0.705263,
+            "macro_f1": 0.792526,
+            "confusion_matrix": {
+              "tp": 2664,
+              "tn": 871,
+              "fp": 94,
+              "fn": 634
+            }
+          },
+          "avg_predict_ms": 0.002024,
+          "total_predict_ms": 8.6282,
+          "avg_update_ms": 9.1e-05,
+          "total_update_ms": 0.3859,
+          "max_memory_size": 1,
+          "avg_memory_size": 1.0,
+          "recovery_steps": 1191,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/multistage_FixedThreshold.csv"
+        },
+        "OnlineBoundedKNN": {
+          "model": "OnlineBoundedKNN",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.946751,
+            "balanced_accuracy": 0.903275,
+            "precision_wet": 0.950161,
+            "recall_wet": 0.982717,
+            "f1_wet": 0.966165,
+            "precision_dry": 0.933099,
+            "recall_dry": 0.823834,
+            "f1_dry": 0.875069,
+            "macro_f1": 0.920617,
+            "confusion_matrix": {
+              "tp": 3241,
+              "tn": 795,
+              "fp": 170,
+              "fn": 57
+            }
+          },
+          "avg_predict_ms": 0.004596,
+          "total_predict_ms": 19.5908,
+          "avg_update_ms": 0.004506,
+          "total_update_ms": 19.2071,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": 100,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/multistage_OnlineBoundedKNN.csv"
+        },
+        "WebOfMemory_V1": {
+          "model": "WebOfMemory_V1",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.988037,
+            "balanced_accuracy": 0.983838,
+            "precision_wet": 0.993015,
+            "recall_wet": 0.99151,
+            "f1_wet": 0.992262,
+            "precision_dry": 0.971134,
+            "recall_dry": 0.976166,
+            "f1_dry": 0.973643,
+            "macro_f1": 0.982953,
+            "confusion_matrix": {
+              "tp": 3270,
+              "tn": 942,
+              "fp": 23,
+              "fn": 28
+            }
+          },
+          "avg_predict_ms": 0.006476,
+          "total_predict_ms": 27.6084,
+          "avg_update_ms": 0.009887,
+          "total_update_ms": 42.1484,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": 100,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/multistage_WebOfMemory_V1.csv"
+        },
+        "WebOfMemory_Graph": {
+          "model": "WebOfMemory_Graph",
+          "metrics": {
+            "n_samples": 4263,
+            "accuracy": 0.988037,
+            "balanced_accuracy": 0.983838,
+            "precision_wet": 0.993015,
+            "recall_wet": 0.99151,
+            "f1_wet": 0.992262,
+            "precision_dry": 0.971134,
+            "recall_dry": 0.976166,
+            "f1_dry": 0.973643,
+            "macro_f1": 0.982953,
+            "confusion_matrix": {
+              "tp": 3270,
+              "tn": 942,
+              "fp": 23,
+              "fn": 28
+            }
+          },
+          "avg_predict_ms": 0.022183,
+          "total_predict_ms": 94.5644,
+          "avg_update_ms": 0.009944,
+          "total_update_ms": 42.3929,
+          "max_memory_size": 10,
+          "avg_memory_size": 10.0,
+          "recovery_steps": 100,
+          "log_csv": "experiment_workspace/results/20261224_115804_full/logs/multistage_WebOfMemory_Graph.csv"
+        }
+      }
+    }
+  },
+  "ablations": {
+    "original": {
+      "V1_full": {
+        "model": "V1_full",
+        "metrics": {
+          "n_samples": 4263,
+          "accuracy": 0.992259,
+          "balanced_accuracy": 0.989866,
+          "precision_wet": 0.995749,
+          "recall_wet": 0.994239,
+          "f1_wet": 0.994993,
+          "precision_dry": 0.980412,
+          "recall_dry": 0.985492,
+          "f1_dry": 0.982946,
+          "macro_f1": 0.988969,
+          "confusion_matrix": {
+            "tp": 3279,
+            "tn": 951,
+            "fp": 14,
+            "fn": 19
+          }
+        },
+        "avg_predict_ms": 0.005821,
+        "total_predict_ms": 24.8142,
+        "avg_update_ms": 0.009359,
+        "total_update_ms": 39.8969,
+        "max_memory_size": 10,
+        "avg_memory_size": 10.0,
+        "recovery_steps": null,
+        "log_csv": null
+      },
+      "no_reinforcement": {
+        "model": "no_reinforcement",
+        "metrics": {
+          "n_samples": 4263,
+          "accuracy": 0.98616,
+          "balanced_accuracy": 0.976394,
+          "precision_wet": 0.987948,
+          "recall_wet": 0.994239,
+          "f1_wet": 0.991084,
+          "precision_dry": 0.979873,
+          "recall_dry": 0.958549,
+          "f1_dry": 0.969094,
+          "macro_f1": 0.980089,
+          "confusion_matrix": {
+            "tp": 3279,
+            "tn": 925,
+            "fp": 40,
+            "fn": 19
+          }
+        },
+        "avg_predict_ms": 0.005997,
+        "total_predict_ms": 25.5641,
+        "avg_update_ms": 0.007187,
+        "total_update_ms": 30.637,
+        "max_memory_size": 10,
+        "avg_memory_size": 10.0,
+        "recovery_steps": null,
+        "log_csv": null
+      },
+      "no_decay": {
+        "model": "no_decay",
+        "metrics": {
+          "n_samples": 4263,
+          "accuracy": 0.988037,
+          "balanced_accuracy": 0.982005,
+          "precision_wet": 0.991523,
+          "recall_wet": 0.993026,
+          "f1_wet": 0.992274,
+          "precision_dry": 0.976042,
+          "recall_dry": 0.970984,
+          "f1_dry": 0.973506,
+          "macro_f1": 0.98289,
+          "confusion_matrix": {
+            "tp": 3275,
+            "tn": 937,
+            "fp": 28,
+            "fn": 23
+          }
+        },
+        "avg_predict_ms": 0.005883,
+        "total_predict_ms": 25.0777,
+        "avg_update_ms": 0.00649,
+        "total_update_ms": 27.6666,
+        "max_memory_size": 10,
+        "avg_memory_size": 10.0,
+        "recovery_steps": null,
+        "log_csv": null
+      },
+      "with_graph_prop": {
+        "model": "with_graph_prop",
+        "metrics": {
+          "n_samples": 4263,
+          "accuracy": 0.992259,
+          "balanced_accuracy": 0.989866,
+          "precision_wet": 0.995749,
+          "recall_wet": 0.994239,
+          "f1_wet": 0.994993,
+          "precision_dry": 0.980412,
+          "recall_dry": 0.985492,
+          "f1_dry": 0.982946,
+          "macro_f1": 0.988969,
+          "confusion_matrix": {
+            "tp": 3279,
+            "tn": 951,
+            "fp": 14,
+            "fn": 19
+          }
+        },
+        "avg_predict_ms": 0.021834,
+        "total_predict_ms": 93.0782,
+        "avg_update_ms": 0.009749,
+        "total_update_ms": 41.5587,
+        "max_memory_size": 10,
+        "avg_memory_size": 10.0,
+        "recovery_steps": null,
+        "log_csv": null
+      }
+    },
+    "abrupt_shift": {
+      "V1_full": {
+        "model": "V1_full",
+        "metrics": {
+          "n_samples": 4263,
+          "accuracy": 0.988037,
+          "balanced_accuracy": 0.983838,
+          "precision_wet": 0.993015,
+          "recall_wet": 0.99151,
+          "f1_wet": 0.992262,
+          "precision_dry": 0.971134,
+          "recall_dry": 0.976166,
+          "f1_dry": 0.973643,
+          "macro_f1": 0.982953,
+          "confusion_matrix": {
+            "tp": 3270,
+            "tn": 942,
+            "fp": 23,
+            "fn": 28
+          }
+        },
+        "avg_predict_ms": 0.006412,
+        "total_predict_ms": 27.3345,
+        "avg_update_ms": 0.010363,
+        "total_update_ms": 44.1754,
+        "max_memory_size": 10,
+        "avg_memory_size": 10.0,
+        "recovery_steps": 100,
+        "log_csv": null
+      },
+      "no_reinforcement": {
+        "model": "no_reinforcement",
+        "metrics": {
+          "n_samples": 4263,
+          "accuracy": 0.984753,
+          "balanced_accuracy": 0.975851,
+          "precision_wet": 0.988221,
+          "recall_wet": 0.992116,
+          "f1_wet": 0.990165,
+          "precision_dry": 0.972689,
+          "recall_dry": 0.959585,
+          "f1_dry": 0.966093,
+          "macro_f1": 0.978129,
+          "confusion_matrix": {
+            "tp": 3272,
+            "tn": 926,
+            "fp": 39,
+            "fn": 26
+          }
+        },
+        "avg_predict_ms": 0.007269,
+        "total_predict_ms": 30.9869,
+        "avg_update_ms": 0.008983,
+        "total_update_ms": 38.2946,
+        "max_memory_size": 10,
+        "avg_memory_size": 10.0,
+        "recovery_steps": 100,
+        "log_csv": null
+      },
+      "no_decay": {
+        "model": "no_decay",
+        "metrics": {
+          "n_samples": 4263,
+          "accuracy": 0.954023,
+          "balanced_accuracy": 0.960022,
+          "precision_wet": 0.991134,
+          "recall_wet": 0.94906,
+          "f1_wet": 0.969641,
+          "precision_dry": 0.847964,
+          "recall_dry": 0.970984,
+          "f1_dry": 0.905314,
+          "macro_f1": 0.937477,
+          "confusion_matrix": {
+            "tp": 3130,
+            "tn": 937,
+            "fp": 28,
+            "fn": 168
+          }
+        },
+        "avg_predict_ms": 0.007137,
+        "total_predict_ms": 30.4253,
+        "avg_update_ms": 0.008519,
+        "total_update_ms": 36.3156,
+        "max_memory_size": 10,
+        "avg_memory_size": 10.0,
+        "recovery_steps": 131,
+        "log_csv": null
+      },
+      "with_graph_prop": {
+        "model": "with_graph_prop",
+        "metrics": {
+          "n_samples": 4263,
+          "accuracy": 0.988037,
+          "balanced_accuracy": 0.983838,
+          "precision_wet": 0.993015,
+          "recall_wet": 0.99151,
+          "f1_wet": 0.992262,
+          "precision_dry": 0.971134,
+          "recall_dry": 0.976166,
+          "f1_dry": 0.973643,
+          "macro_f1": 0.982953,
+          "confusion_matrix": {
+            "tp": 3270,
+            "tn": 942,
+            "fp": 23,
+            "fn": 28
+          }
+        },
+        "avg_predict_ms": 0.025111,
+        "total_predict_ms": 107.0487,
+        "avg_update_ms": 0.011343,
+        "total_update_ms": 48.3563,
+        "max_memory_size": 10,
+        "avg_memory_size": 10.0,
+        "recovery_steps": 100,
+        "log_csv": null
+      }
+    }
+  }
+}

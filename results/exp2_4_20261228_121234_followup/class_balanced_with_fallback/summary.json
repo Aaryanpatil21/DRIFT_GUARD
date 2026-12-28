@@ -1,0 +1,180 @@
+{
+  "aggregated_5_seeds": {
+    "original": {
+      "FixedThreshold": {
+        "accuracy_mean": 0.945181,
+        "accuracy_std": 0.001181,
+        "balanced_accuracy_mean": 0.945181,
+        "balanced_accuracy_std": 0.001181,
+        "macro_f1_mean": 0.945067,
+        "macro_f1_std": 0.001178,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.945181,
+        "fallback_rate_mean": 1.0,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.990881,
+        "recall_dry_mean": 0.899482
+      },
+      "OnlineBoundedKNN": {
+        "accuracy_mean": 0.94943,
+        "accuracy_std": 0.002756,
+        "balanced_accuracy_mean": 0.94943,
+        "balanced_accuracy_std": 0.002756,
+        "macro_f1_mean": 0.949331,
+        "macro_f1_std": 0.002765,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.94943,
+        "fallback_rate_mean": 0.000932,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.905285,
+        "recall_dry_mean": 0.993575
+      },
+      "WebOfMemory_V1": {
+        "accuracy_mean": 0.97171,
+        "accuracy_std": 0.001301,
+        "balanced_accuracy_mean": 0.97171,
+        "balanced_accuracy_std": 0.001301,
+        "macro_f1_mean": 0.971709,
+        "macro_f1_std": 0.001301,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.97171,
+        "fallback_rate_mean": 0.055337,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.967668,
+        "recall_dry_mean": 0.975752
+      }
+    },
+    "abrupt_shift": {
+      "FixedThreshold": {
+        "accuracy_mean": 0.890466,
+        "accuracy_std": 0.006662,
+        "balanced_accuracy_mean": 0.890466,
+        "balanced_accuracy_std": 0.006662,
+        "macro_f1_mean": 0.889674,
+        "macro_f1_std": 0.006776,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.890466,
+        "fallback_rate_mean": 1.0,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.80601,
+        "recall_dry_mean": 0.974922
+      },
+      "OnlineBoundedKNN": {
+        "accuracy_mean": 0.948497,
+        "accuracy_std": 0.002707,
+        "balanced_accuracy_mean": 0.948497,
+        "balanced_accuracy_std": 0.002707,
+        "macro_f1_mean": 0.948392,
+        "macro_f1_std": 0.002717,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.948497,
+        "fallback_rate_mean": 0.000932,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.90342,
+        "recall_dry_mean": 0.993575
+      },
+      "WebOfMemory_V1": {
+        "accuracy_mean": 0.968705,
+        "accuracy_std": 0.002876,
+        "balanced_accuracy_mean": 0.968705,
+        "balanced_accuracy_std": 0.002876,
+        "macro_f1_mean": 0.968701,
+        "macro_f1_std": 0.002878,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.968705,
+        "fallback_rate_mean": 0.053886,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.958964,
+        "recall_dry_mean": 0.978446
+      }
+    },
+    "gradual_linear": {
+      "FixedThreshold": {
+        "accuracy_mean": 0.893368,
+        "accuracy_std": 0.005161,
+        "balanced_accuracy_mean": 0.893368,
+        "balanced_accuracy_std": 0.005161,
+        "macro_f1_mean": 0.892642,
+        "macro_f1_std": 0.005253,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.893368,
+        "fallback_rate_mean": 1.0,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.811399,
+        "recall_dry_mean": 0.975337
+      },
+      "OnlineBoundedKNN": {
+        "accuracy_mean": 0.948912,
+        "accuracy_std": 0.00258,
+        "balanced_accuracy_mean": 0.948912,
+        "balanced_accuracy_std": 0.00258,
+        "macro_f1_mean": 0.948808,
+        "macro_f1_std": 0.00259,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.948912,
+        "fallback_rate_mean": 0.000932,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.904041,
+        "recall_dry_mean": 0.993782
+      },
+      "WebOfMemory_V1": {
+        "accuracy_mean": 0.971295,
+        "accuracy_std": 0.001993,
+        "balanced_accuracy_mean": 0.971295,
+        "balanced_accuracy_std": 0.001993,
+        "macro_f1_mean": 0.971293,
+        "macro_f1_std": 0.001993,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.971295,
+        "fallback_rate_mean": 0.052746,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.962487,
+        "recall_dry_mean": 0.980104
+      }
+    },
+    "multistage": {
+      "FixedThreshold": {
+        "accuracy_mean": 0.793472,
+        "accuracy_std": 0.007846,
+        "balanced_accuracy_mean": 0.793472,
+        "balanced_accuracy_std": 0.007846,
+        "macro_f1_mean": 0.791419,
+        "macro_f1_std": 0.007921,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.793472,
+        "fallback_rate_mean": 1.0,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.892642,
+        "recall_dry_mean": 0.694301
+      },
+      "OnlineBoundedKNN": {
+        "accuracy_mean": 0.947772,
+        "accuracy_std": 0.002824,
+        "balanced_accuracy_mean": 0.947772,
+        "balanced_accuracy_std": 0.002824,
+        "macro_f1_mean": 0.94767,
+        "macro_f1_std": 0.002832,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.947772,
+        "fallback_rate_mean": 0.000932,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.903627,
+        "recall_dry_mean": 0.991917
+      },
+      "WebOfMemory_V1": {
+        "accuracy_mean": 0.965803,
+        "accuracy_std": 0.001718,
+        "balanced_accuracy_mean": 0.965803,
+        "balanced_accuracy_std": 0.001718,
+        "macro_f1_mean": 0.965802,
+        "macro_f1_std": 0.001719,
+        "coverage_mean": 1.0,
+        "selective_accuracy_mean": 0.965803,
+        "fallback_rate_mean": 0.053161,
+        "unknown_mean": 0,
+        "recall_wet_mean": 0.96,
+        "recall_dry_mean": 0.971606
+      }
+    }
+  }
+}
